@@ -1,0 +1,20 @@
+bin/
+*.log
+*.xml
+__pycache__/
+.deps/
+.venv/
+venv/
+*.py[cod]
+.env
+.env.*
+*.dpapi
+*.sqlite*
+*.db
+*.pcap*
+*.json
+ZTE F8648P Control Center/
+*.dpapi.*
+*.lock
+*.zip
+.pytest_cache/
