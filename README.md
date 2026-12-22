@@ -8,6 +8,22 @@ A native Windows desktop app for monitoring and managing a ZTE ZXHN F8648P home 
 
 > **Compatibility** — Tested on the F8648P with firmware `V2.0.12P9N5H`. ISP customizations, firmware revisions and account permissions can affect available functions. Other router models are untested.
 
+## Screenshots
+
+All seven tabs are shown with simulated data. Select any screenshot to view it at full size.
+
+### Monitor
+
+[![Monitor showing a demo laptop’s download and upload graph alongside observed destinations](docs/screenshots/monitor.png)](docs/screenshots/monitor.png)
+
+| Devices | Topology |
+| --- | --- |
+| [![Devices with signal quality, link speed and trust status](docs/screenshots/devices.png)](docs/screenshots/devices.png) | [![Topology tree grouping devices by router and mesh node](docs/screenshots/topology.png)](docs/screenshots/topology.png) |
+| **History** | **Router** |
+| [![History of received and sent data by device](docs/screenshots/history.png)](docs/screenshots/history.png) | [![Router health trends, optical readings and Ethernet port statistics](docs/screenshots/router.png)](docs/screenshots/router.png) |
+| **Events** | **Settings** |
+| [![Events showing device arrivals, departures and IP changes](docs/screenshots/events.png)](docs/screenshots/events.png) | [![Settings for sign-in, notifications, access controls and storage](docs/screenshots/settings.png)](docs/screenshots/settings.png) |
+
 ## Quick start
 
 1. Install [Python for Windows](https://www.python.org/downloads/windows/) with the Python launcher. Development and testing use Python 3.14.
